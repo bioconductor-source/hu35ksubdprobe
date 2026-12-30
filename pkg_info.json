@@ -1,0 +1,8 @@
+{
+  "filename": "hu35ksubdprobe_2.18.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "hu35ksubdprobe",
+  "source_ver": "src/contrib/hu35ksubdprobe_2.18.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/hu35ksubdprobe_2.18.0.tar.gz",
+  "version": "2.18.0"
+}
